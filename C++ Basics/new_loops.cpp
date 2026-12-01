@@ -37,9 +37,24 @@ do {
         }
 // it runs the for loop and prints out each iteration
 // if the for loop is 5 it will js stop the loop
+// even tho its not 10 yet
         cout << i << '\n';
     }
 
+
+    for (int i = 0; i < 10; i++) {
+
+        if (i == 5) {
+            continue;
+        }
+
+        cout << i << '\n';
+    }
+// a contine is similar
+// continue will skip the iteration
+// and will continue the rest after
+// ts prints ..3,4,__, 6,7..
+//it will skip 5 
 
 
 
